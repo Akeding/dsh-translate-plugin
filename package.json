@@ -1,6 +1,6 @@
 {
   "name": "dsh-translate-plugin",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "DSH translation plugin: when enabled, every AI reply also outputs a translation in the configured language.",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
