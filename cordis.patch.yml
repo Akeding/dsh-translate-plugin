@@ -1,0 +1,9 @@
+# Bundle layer for dsh-translate-plugin.
+#
+# Inserting one Loader row activates both halves: the host module (system-prompt
+# contribution) and, through package.json `dsh.client`, the browser Settings
+# section. The row id doubles as the Settings form namespace the browser half
+# edits, so keep `id` in sync with `NAMESPACE` in src/client/index.tsx.
+- insert:
+    - id: dsh-translate
+      name: dsh-translate-plugin

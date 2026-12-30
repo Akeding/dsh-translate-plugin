@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI translated output (dsh-translate-plugin)",
+    "description": "Enable translated output and pick a target language (an editable dropdown) in Settings, and every AI reply becomes bilingual piece by piece: the original text on top, with its translation in the target language directly below each paragraph or list item, and inline beside headings. Implemented as a system-prompt contribution, so it works with every model adapter and settings changes apply immediately."
+  }
+}
