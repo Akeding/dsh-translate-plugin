@@ -276,6 +276,10 @@ Plugin `0.2.x` was updated for the dsh `0.4.0-rc.2` interfaces and runtime:
 - The Settings page is a Web UI; in headless / SDK profiles without a Web UI, you can configure `enabled` and `targetLanguage` directly in YAML / a patch file, and the host half works the same way.
 - The DSH desktop profile is the same `$DSH_HOME/profiles/desktop` used by the CLI `--profile desktop`; quit the desktop app completely before modifying the desktop profile through the CLI.
 
+## Roadmap
+
+See [`docs/optimization-plan.md`](./docs/optimization-plan.md) (in Chinese) for the planned optimization work: reliability validation, translation modes, reading experience, glossary and style, an independent translation engine, and multi-model evaluation.
+
 ## License
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)

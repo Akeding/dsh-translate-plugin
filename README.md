@@ -276,6 +276,10 @@ dsh --profile smoke --no-open --port 3199   # 打开终端打印的带 token URL
 - 设置页是 Web 端界面；在 headless / SDK 等无 Web UI 的 profile 中，可以直接在 yaml / patch 里配置 `enabled` 与 `targetLanguage`，宿主半侧同样生效。
 - DSH 桌面端的 profile 与命令行使用的 `--profile desktop` 是同一个 `$DSH_HOME/profiles/desktop`；通过 CLI 修改 desktop profile 前请先完全退出桌面端。
 
+## 路线图
+
+后续优化方向（可靠性校验、翻译模式、阅读体验、术语与风格、独立翻译引擎、多模型评测）见 [`docs/optimization-plan.md`](./docs/optimization-plan.md)。
+
 ## License
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
