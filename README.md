@@ -4,6 +4,8 @@
 [![DSH](https://img.shields.io/badge/dsh-%3E%3D0.4.0--rc.2%20%3C0.5.0-4f46e5)](https://github.com/deepseek-ai/deepseek-harness)
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
+简体中文 | [English](./README.en.md)
+
 DeepSeek Harness（dsh）的双语翻译输出插件：在 **设置 → 翻译** 中开启并选择目标语言后，AI 发出的每条包含自然语言的消息都会以**逐段对照**的形式输出——每一段原文在上、译文紧随其下（标题则原文与译文同一行），在**同一条流式回复**中完成。多步骤任务执行过程中的进度更新、状态说明和最终回答同样会逐条翻译。
 
 ## 功能特性
